@@ -15,6 +15,4 @@ The sounds of the guns are cut, retuned and mixed from recordings of real guns.
 
 Impacts, ricochets, splashes and a few more are played from Minecraft itself and not copied.
 
-## Made with
 
-Python, Blender for pictures, and Claude Code.
