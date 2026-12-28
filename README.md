@@ -11,8 +11,8 @@ There are two versions with the same guns. Pick one.
 
 | | Automatic guns fire | File |
 |---|---|---|
-| **Normal** | three rounds a click, or one | [BrassAndSteel-1.5.2.mcaddon](https://github.com/NotTheSteve12/BrassAndSteel/releases/download/v1.5.2/BrassAndSteel-1.5.2.mcaddon) |
-| **Full Auto** | for as long as you hold the button, or three, or one | [BrassAndSteel-FullAuto-1.5.2.mcaddon](https://github.com/NotTheSteve12/BrassAndSteel/releases/download/v1.5.2/BrassAndSteel-FullAuto-1.5.2.mcaddon) |
+| **Normal** | three rounds a click, or one | [BrassAndSteel-1.5.3.mcaddon](https://github.com/NotTheSteve12/BrassAndSteel/releases/download/v1.5.3/BrassAndSteel-1.5.3.mcaddon) |
+| **Full Auto** | for as long as you hold the button, or three, or one | [BrassAndSteel-FullAuto-1.5.3.mcaddon](https://github.com/NotTheSteve12/BrassAndSteel/releases/download/v1.5.3/BrassAndSteel-FullAuto-1.5.3.mcaddon) |
 
 Full Auto has been tried with mouse and keyboard on Windows. If you play on a phone or with a controller and holding the button does not work well, take the normal version.
 Now and then you may see a thin line on the screen while you hold the button: Minecraft draws it, and an add-on cannot switch it off.
