@@ -1,6 +1,6 @@
 # Brass and Steel
 
-21 guns and 3 grenades for **Minecraft Bedrock Edition**, with their own models, moving parts, reload animations and recorded sounds.
+24 guns and 4 grenades for **Minecraft Bedrock Edition**, with their own models, moving parts, reload animations and recorded sounds.
 Free. No experiments to switch on. Made by NotTheSteve12.
 
 ![Brass and Steel](images/cover.jpg)
@@ -11,8 +11,8 @@ There are two versions with the same guns. Pick one.
 
 | | Automatic guns fire | File |
 |---|---|---|
-| **Normal** | three rounds a click, or one | [BrassAndSteel-1.0.1.mcaddon](https://github.com/NotTheSteve12/BrassAndSteel/releases/download/v1.0.1/BrassAndSteel-1.0.1.mcaddon) |
-| **Full Auto** | for as long as you hold the button, or three, or one | [BrassAndSteel-FullAuto-1.0.1.mcaddon](https://github.com/NotTheSteve12/BrassAndSteel/releases/download/v1.0.1/BrassAndSteel-FullAuto-1.0.1.mcaddon) |
+| **Normal** | three rounds a click, or one | [BrassAndSteel-1.5.2.mcaddon](https://github.com/NotTheSteve12/BrassAndSteel/releases/download/v1.5.2/BrassAndSteel-1.5.2.mcaddon) |
+| **Full Auto** | for as long as you hold the button, or three, or one | [BrassAndSteel-FullAuto-1.5.2.mcaddon](https://github.com/NotTheSteve12/BrassAndSteel/releases/download/v1.5.2/BrassAndSteel-FullAuto-1.5.2.mcaddon) |
 
 Full Auto has been tried with mouse and keyboard on Windows. If you play on a phone or with a controller and holding the button does not work well, take the normal version.
 Now and then you may see a thin line on the screen while you hold the button: Minecraft draws it, and an add-on cannot switch it off.
@@ -43,6 +43,7 @@ Use only one of the two in a world. Friends who join your world get the packs fr
 | KRISS Vector | Submachine gun | 25 | .45 ACP Round |
 | AWP | Sniper rifle, bolt action | 5 | .338 Magnum Round |
 | M24 | Sniper rifle, bolt action | 5 | 7.62x51mm Round |
+| Kar98k | Bolt-action rifle, iron sights | 5 | 7.92x57mm Mauser Round |
 | SVD Dragunov | Sniper rifle, semi-automatic | 10 | 7.62x54mmR Round |
 | Barrett M82A1 | Anti-materiel rifle | 10 | .50 BMG Round |
 | Benelli M4 | Shotgun, semi-automatic | 7 | 12 Gauge Shell |
@@ -52,7 +53,9 @@ Use only one of the two in a world. Friends who join your world get the packs fr
 | Beretta M9A4 Suppressed | Pistol, suppressed | 18 | 9mm Round |
 | M1911A1 | Pistol | 7 | .45 ACP Round |
 | Desert Eagle .50 AE | Pistol | 7 | .50 AE Round |
+| Model 29 .44 Magnum | Revolver | 6 | .44 Magnum Round |
 | Helion LR-4 Laser Rifle | Laser rifle, own design | 24 | Laser Charge |
+| Tempest AP-2 Shock Pistol | Shock pistol, own design | 8 | Laser Charge |
 | RPG-7 | Rocket launcher | 1 | PG-7V Rocket |
 
 | Grenade | |
@@ -60,6 +63,7 @@ Use only one of the two in a world. Friends who join your world get the packs fr
 | Arc Grenade | Shocks everyone near for a while, own design |
 | M67 Frag Grenade | Bounces and goes off after 3 seconds |
 | AN-M14 Incendiary | Bursts where it lands and burns the ground |
+| Barrier Grenade | Puts up a see-through wall that stops everything shot at it, own design |
 
 You find everything in the Creative inventory. In Survival every gun and round has a crafting recipe.
 
