@@ -1,31 +1,31 @@
 # Brass and Steel
 
-24 guns and 4 grenades for **Minecraft Bedrock Edition**, with their own models, moving parts, reload animations and recorded sounds.
+24 guns, 4 grenades, air-drop supply calls with Daizy, and First Aid Kits for **Minecraft Bedrock Edition**, with their own models, moving parts, reload animations and recorded sounds.
 Free. No experiments to switch on. Made by NotTheSteve12.
 
 ![Brass and Steel](images/cover.jpg)
 
 ## Download
 
-There are two versions with the same guns. Pick one.
+There are three versions with the same weapons and supplies. Pick one.
 
 | | Automatic guns fire | File |
 |---|---|---|
-| **Normal** | three rounds a click, or one | [BrassAndSteel-1.5.3.mcaddon](https://github.com/NotTheSteve12/BrassAndSteel/releases/download/v1.5.3/BrassAndSteel-1.5.3.mcaddon) |
-| **Full Auto** | for as long as you hold the button, or three, or one | [BrassAndSteel-FullAuto-1.5.3.mcaddon](https://github.com/NotTheSteve12/BrassAndSteel/releases/download/v1.5.3/BrassAndSteel-FullAuto-1.5.3.mcaddon) |
+| **Normal** | three rounds a click, or one | [BrassAndSteel-1.5.5.mcaddon](https://github.com/NotTheSteve12/BrassAndSteel/releases/download/v1.5.5/BrassAndSteel-1.5.5.mcaddon) |
+| **Full Auto** | click for one round, hold to keep firing (mouse & keyboard on Windows; also works on touch) | [BrassAndSteel-FullAuto-1.5.5.mcaddon](https://github.com/NotTheSteve12/BrassAndSteel/releases/download/v1.5.5/BrassAndSteel-FullAuto-1.5.5.mcaddon) |
+| **Pocket** | on-screen **Fire / Throw / Call / Heal** buttons for phones and tablets, hold for full auto | [BrassAndSteel-Pocket-1.5.5.mcaddon](https://github.com/NotTheSteve12/BrassAndSteel/releases/download/v1.5.5/BrassAndSteel-Pocket-1.5.5.mcaddon) |
 
-Full Auto has been tried with mouse and keyboard on Windows. If you play on a phone or with a controller and holding the button does not work well, take the normal version.
-Now and then you may see a thin line on the screen while you hold the button: Minecraft draws it, and an add-on cannot switch it off.
+If you use **Full Auto**, you may occasionally see a thin selection line while holding the button — Minecraft draws it and an add-on cannot switch it off.
 
 ## Install
 
 You need Minecraft Bedrock **1.26.70 or newer**, on Windows, Android or iOS.
 
-1. Download one of the two files.
+1. Download one of the three files.
 2. Open it. Minecraft starts and imports both packs.
-3. In the settings of your world, activate **Brass and Steel** (or **Brass and Steel Full Auto**) under Behavior Packs. The resource pack comes along by itself.
+3. In the settings of your world, activate **Brass and Steel** (or **Brass and Steel Full Auto** / **Brass and Steel Pocket**) under Behavior Packs. The resource pack comes along by itself.
 
-Use only one of the two in a world. Friends who join your world get the packs from you.
+Use only one of the three in a world. If a world still shows an older version, remove the old pack in its settings and activate the new one. Friends who join your world get the packs from you.
 
 ## The guns
 
@@ -65,23 +65,28 @@ Use only one of the two in a world. Friends who join your world get the packs fr
 | AN-M14 Incendiary | Bursts where it lands and burns the ground |
 | Barrier Grenade | Puts up a see-through wall that stops everything shot at it, own design |
 
-You find everything in the Creative inventory. In Survival every gun and round has a crafting recipe.
+| Supplies | |
+|---|---|
+| Walkie-Talkie | Calls Daizy, who parachutes down under open sky with a Supply Crate (ammo refills, 2 First Aid Kits, 2 Frag Grenades, 1 Barrier Grenade) |
+| First Aid Kit | Restores 5 hearts over 3 seconds (8-second cooldown) |
+
+You find everything sorted into collapsible categories in the Creative inventory and crafting menu. In Survival every weapon, round, grenade, Walkie-Talkie, and First Aid Kit has a crafting recipe.
 
 ![In the game](images/in_game.jpg)
 
 ## Controls
 
-| | Mouse and keyboard | Controller | Touch |
-|---|---|---|---|
-| Fire | left click | RT | attack button |
-| Aim | right click, or hold it | LT | use button |
-| Reload; look at the gun when it is full | swap hands (F) | X | sneak twice, quickly |
-| Change the way of firing | sneak + swap hands | sneak + X | sneak twice while aiming |
-| Grenade: far, near, look at it | left click, right click, F | RT, LT, X | attack, use, sneak twice |
+| | Mouse and keyboard | Controller | Touch (Normal) | Touch (Pocket / Full Auto) |
+|---|---|---|---|---|
+| Fire / Call / Heal | left click | RT | attack button | attack button, tap, or on-screen button |
+| Aim | right click, or hold it | LT | use button | sneak (sneak again to lower) |
+| Reload; look at the gun when it is full | swap hands (F) | X | sneak twice, quickly | sneak twice, quickly |
+| Change the way of firing | sneak + swap hands | sneak + X | sneak twice while aiming | — |
+| Grenade: far, near, look at it | left click, right click, F | RT, LT, X | attack, use, sneak twice | tap/button throws far, while sneaking tosses near, sneak twice to inspect |
 
 **Reload with R:** in Minecraft's own keyboard settings, put "swap hands" on R.
 
-**On a phone or tablet** first choose *Joystick & aim crosshair* in Settings > Touch. The other touch layouts have no attack and use buttons.
+**On a phone or tablet** using the Normal version, first choose *Joystick & aim crosshair* in Settings > Touch. Or download the **Pocket** edition for dedicated on-screen action buttons and sneak-to-aim controls.
 
 In Survival a gun only reloads if you carry the right ammunition.
 
